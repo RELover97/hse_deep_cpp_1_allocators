@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000"><defs><marker id="arr" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" fill="#235B73"/></marker></defs>
+<rect x="0" y="0" width="1600" height="1000" rx="0" fill="#F5F2EC" stroke="#F5F2EC" stroke-width="2"/>
+<rect x="0" y="0" width="1600" height="10" rx="0" fill="#235B73" stroke="#235B73" stroke-width="2"/>
+<text xml:space="preserve" x="64" y="58" font-family="DejaVu Sans Condensed" font-size="24" font-weight="700" font-style="normal" text-anchor="start" fill="#235B73">ПАМЯТЬ И ОБЪЕКТЫ</text>
+<text xml:space="preserve" x="64" y="120" font-family="DejaVu Sans Condensed" font-size="53" font-weight="700" font-style="normal" text-anchor="start" fill="#242B2A">Обычные new и delete: полный цикл</text>
+<text xml:space="preserve" x="64" y="174" font-family="Liberation Sans" font-size="31" font-weight="400" font-style="italic" text-anchor="start" fill="#555C59">Один Ticket с обычным выравниванием, без собственных функций работы с памятью.</text>
+<rect x="64" y="196" width="1472" height="2" rx="0" fill="#D6D1C7" stroke="#D6D1C7" stroke-width="2"/>
+<rect x="64" y="222" width="710" height="128" rx="18" fill="#242C2B" stroke="#242C2B" stroke-width="2"/>
+<text xml:space="preserve" x="88" y="263" font-family="DejaVu Sans Condensed" font-size="24" font-weight="700" font-style="normal" text-anchor="start" fill="#B7CBCD">new-выражение</text>
+<text xml:space="preserve" x="88" y="308" font-family="Liberation Mono" font-size="35" font-weight="400" font-style="normal" text-anchor="start" fill="#F8F5EC">Ticket* p = new Ticket(7);</text>
+<rect x="826" y="222" width="710" height="128" rx="18" fill="#242C2B" stroke="#242C2B" stroke-width="2"/>
+<text xml:space="preserve" x="850" y="263" font-family="DejaVu Sans Condensed" font-size="24" font-weight="700" font-style="normal" text-anchor="start" fill="#B7CBCD">delete-выражение (p не nullptr)</text>
+<text xml:space="preserve" x="850" y="308" font-family="Liberation Mono" font-size="35" font-weight="400" font-style="normal" text-anchor="start" fill="#F8F5EC">delete p;</text>
+<rect x="64" y="393" width="344" height="341" rx="14" fill="#FFFDFC" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="236" y="440" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#785021">1. Получить блок</text>
+<text xml:space="preserve" x="236" y="497" font-family="Liberation Mono" font-size="30" font-weight="400" font-style="normal" text-anchor="middle" fill="#242B2A">::operator new(n)</text>
+<text xml:space="preserve" x="236" y="553" font-family="Liberation Sans" font-size="29" font-weight="400" font-style="normal" text-anchor="middle" fill="#555C59">n = sizeof(Ticket)</text>
+<rect x="82.0" y="609" width="303.0" height="80" rx="8" fill="#F3E4CD" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="233.5" y="660.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#785021">сырые байты</text>
+<path d="M413 562 L433 562" fill="none" stroke="#235B73" stroke-width="4" marker-end="url(#arr)"/>
+<rect x="440" y="393" width="344" height="341" rx="14" fill="#FFFDFC" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="612" y="440" font-family="DejaVu Sans Condensed" font-size="32" font-weight="700" font-style="normal" text-anchor="middle" fill="#12665C">2. Создать объект</text>
+<text xml:space="preserve" x="612" y="497" font-family="Liberation Mono" font-size="30" font-weight="400" font-style="normal" text-anchor="middle" fill="#242B2A">Ticket(7)</text>
+<text xml:space="preserve" x="612" y="553" font-family="Liberation Sans" font-size="29" font-weight="400" font-style="normal" text-anchor="middle" fill="#555C59">Начало жизни</text>
+<rect x="458.0" y="609" width="303.0" height="80" rx="8" fill="#D8ECE5" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="609.5" y="660.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#12665C">id = 7</text>
+<path d="M789 562 L809 562" fill="none" stroke="#235B73" stroke-width="4" marker-end="url(#arr)"/>
+<rect x="816" y="393" width="344" height="341" rx="14" fill="#FFFDFC" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="988" y="440" font-family="DejaVu Sans Condensed" font-size="35" font-weight="700" font-style="normal" text-anchor="middle" fill="#785021">3. Уничтожить</text>
+<text xml:space="preserve" x="988" y="497" font-family="Liberation Mono" font-size="30" font-weight="400" font-style="normal" text-anchor="middle" fill="#242B2A">p-&gt;~Ticket()</text>
+<text xml:space="preserve" x="988" y="553" font-family="Liberation Sans" font-size="29" font-weight="400" font-style="normal" text-anchor="middle" fill="#555C59">Конец жизни</text>
+<rect x="834.0" y="609" width="303.0" height="80" rx="8" fill="#F3E4CD" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="985.5" y="660.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#785021">сырые байты</text>
+<path d="M1165 562 L1185 562" fill="none" stroke="#235B73" stroke-width="4" marker-end="url(#arr)"/>
+<rect x="1192" y="393" width="344" height="341" rx="14" fill="#FFFDFC" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="1364" y="440" font-family="DejaVu Sans Condensed" font-size="35" font-weight="700" font-style="normal" text-anchor="middle" fill="#555C59">4. Вернуть блок</text>
+<text xml:space="preserve" x="1364" y="497" font-family="Liberation Mono" font-size="26" font-weight="400" font-style="normal" text-anchor="middle" fill="#242B2A">::operator delete(p)</text>
+<text xml:space="preserve" x="1364" y="553" font-family="Liberation Sans" font-size="29" font-weight="400" font-style="normal" text-anchor="middle" fill="#555C59">Получает адрес блока</text>
+<rect x="1210.0" y="609" width="303.0" height="80" rx="8" fill="#E6E4DE" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="1361.5" y="660.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#555C59">нет блока</text>
+<rect x="64" y="795" width="1472" height="65" rx="12" fill="#E0EDF1" stroke="#E0EDF1" stroke-width="2"/>
+<text xml:space="preserve" x="88" y="837" font-family="DejaVu Sans Condensed" font-size="31" font-weight="700" font-style="normal" text-anchor="start" fill="#242B2A">new/delete — полный цикл; функции operator new/delete — только работа с памятью.</text>
+<rect x="64" y="879" width="1472" height="83" rx="12" fill="#FFFDFC" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="88" y="929" font-family="DejaVu Sans Condensed" font-size="24" font-weight="700" font-style="normal" text-anchor="start" fill="#235B73">ДАЛЕЕ</text>
+<path d="M211 920 L244 920" fill="none" stroke="#235B73" stroke-width="4" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="270" y="912" font-family="Liberation Sans" font-size="31" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">Это успешный путь. Что произойдёт, если память не получена или конструктор</text>
+<text xml:space="preserve" x="270" y="948" font-family="Liberation Sans" font-size="31" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">бросит исключение?</text>
+</svg>

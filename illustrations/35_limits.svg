@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000"><defs><marker id="arr" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" fill="#235B73"/></marker></defs>
+<rect x="0" y="0" width="1600" height="1000" rx="0" fill="#F5F2EC" stroke="#F5F2EC" stroke-width="2"/>
+<rect x="0" y="0" width="1600" height="10" rx="0" fill="#12665C" stroke="#12665C" stroke-width="2"/>
+<text xml:space="preserve" x="64" y="58" font-family="DejaVu Sans Condensed" font-size="24" font-weight="700" font-style="normal" text-anchor="start" fill="#12665C">СВОЙ АЛЛОКАТОР</text>
+<text xml:space="preserve" x="64" y="120" font-family="DejaVu Sans Condensed" font-size="53" font-weight="700" font-style="normal" text-anchor="start" fill="#242B2A">Когда линейный аллокатор подходит?</text>
+<text xml:space="preserve" x="64" y="174" font-family="Liberation Sans" font-size="31" font-weight="400" font-style="italic" text-anchor="start" fill="#555C59">Это не универсальная замена стандартному аллокатору.</text>
+<rect x="64" y="196" width="1472" height="2" rx="0" fill="#D6D1C7" stroke="#D6D1C7" stroke-width="2"/>
+<rect x="64" y="260" width="710" height="440" rx="18" fill="#FFFDFC" stroke="#D6D1C7" stroke-width="2"/>
+<rect x="66" y="262" width="706" height="9" rx="4" fill="#12665C" stroke="#12665C" stroke-width="2"/>
+<text xml:space="preserve" x="88" y="323" font-family="DejaVu Sans Condensed" font-size="40" font-weight="700" font-style="normal" text-anchor="start" fill="#12665C">Подходит</text>
+<text xml:space="preserve" x="88" y="389" font-family="Liberation Sans" font-size="35" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">Общая граница жизни</text>
+<text xml:space="preserve" x="88" y="446" font-family="Liberation Sans" font-size="35" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">Размер запроса ограничен</text>
+<text xml:space="preserve" x="88" y="503" font-family="Liberation Sans" font-size="35" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">Сброс целиком</text>
+<rect x="826" y="260" width="710" height="440" rx="18" fill="#FFFDFC" stroke="#D6D1C7" stroke-width="2"/>
+<rect x="828" y="262" width="706" height="9" rx="4" fill="#A23F32" stroke="#A23F32" stroke-width="2"/>
+<text xml:space="preserve" x="850" y="323" font-family="DejaVu Sans Condensed" font-size="40" font-weight="700" font-style="normal" text-anchor="start" fill="#A23F32">Не подходит</text>
+<text xml:space="preserve" x="850" y="389" font-family="Liberation Sans" font-size="35" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">Независимые времена жизни</text>
+<text xml:space="preserve" x="850" y="446" font-family="Liberation Sans" font-size="35" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">Непредсказуемый рост</text>
+<text xml:space="preserve" x="850" y="503" font-family="Liberation Sans" font-size="35" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">Общий ресурс без защиты</text>
+<rect x="64" y="795" width="1472" height="65" rx="12" fill="#E0EDF1" stroke="#E0EDF1" stroke-width="2"/>
+<text xml:space="preserve" x="88" y="837" font-family="DejaVu Sans Condensed" font-size="32" font-weight="700" font-style="normal" text-anchor="start" fill="#242B2A">Ускорение не гарантировано: измеряем реальную нагрузку.</text>
+<rect x="64" y="879" width="1472" height="83" rx="12" fill="#FFFDFC" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="88" y="929" font-family="DejaVu Sans Condensed" font-size="24" font-weight="700" font-style="normal" text-anchor="start" fill="#235B73">ДАЛЕЕ</text>
+<path d="M211 920 L244 920" fill="none" stroke="#235B73" stroke-width="4" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="270" y="912" font-family="Liberation Sans" font-size="31" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">Стратегия полезна при общей границе жизни. Есть ли готовый монотонный ресурс в</text>
+<text xml:space="preserve" x="270" y="948" font-family="Liberation Sans" font-size="31" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">C++17?</text>
+</svg>

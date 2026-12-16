@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000"><defs><marker id="arr" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" fill="#235B73"/></marker></defs>
+<rect x="0" y="0" width="1600" height="1000" rx="0" fill="#F5F2EC" stroke="#F5F2EC" stroke-width="2"/>
+<rect x="0" y="0" width="1600" height="10" rx="0" fill="#12665C" stroke="#12665C" stroke-width="2"/>
+<text xml:space="preserve" x="64" y="58" font-family="DejaVu Sans Condensed" font-size="24" font-weight="700" font-style="normal" text-anchor="start" fill="#12665C">СВОЙ АЛЛОКАТОР</text>
+<rect x="1051.390625" y="28" width="484.609375" height="43" rx="10" fill="#D8ECE5" stroke="#D8ECE5" stroke-width="2"/>
+<text xml:space="preserve" x="1069.390625" y="57" font-family="DejaVu Sans Condensed" font-size="24" font-weight="700" font-style="normal" text-anchor="start" fill="#12665C">ЗАПУСТИТЬ: ./build/15_search_reuse</text>
+<text xml:space="preserve" x="64" y="120" font-family="DejaVu Sans Condensed" font-size="53" font-weight="700" font-style="normal" text-anchor="start" fill="#242B2A">Вариант B: оставляем vector между запросами</text>
+<text xml:space="preserve" x="64" y="174" font-family="Liberation Sans" font-size="31" font-weight="400" font-style="italic" text-anchor="start" fill="#555C59">clear удаляет элементы, но не уменьшает ёмкость.</text>
+<rect x="64" y="196" width="1472" height="2" rx="0" fill="#D6D1C7" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="64" y="290" font-family="DejaVu Sans Condensed" font-size="31" font-weight="700" font-style="normal" text-anchor="start" fill="#242B2A">После запроса 1: capacity</text>
+<rect x="620.0" y="260" width="300.3333333333333" height="82" rx="8" fill="#F3E4CD" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="770.1666666666666" y="312.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#785021">8</text>
+<rect x="925.3333333333333" y="260" width="300.3333333333333" height="82" rx="8" fill="#F3E4CD" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="1075.5" y="312.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#785021">1</text>
+<rect x="1230.6666666666665" y="260" width="300.3333333333333" height="82" rx="8" fill="#F3E4CD" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="1380.8333333333333" y="312.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#785021">1</text>
+<text xml:space="preserve" x="64" y="450" font-family="DejaVu Sans Condensed" font-size="31" font-weight="700" font-style="normal" text-anchor="start" fill="#242B2A">После запроса 2: capacity</text>
+<rect x="620.0" y="420" width="300.3333333333333" height="82" rx="8" fill="#F3E4CD" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="770.1666666666666" y="472.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#785021">8</text>
+<rect x="925.3333333333333" y="420" width="300.3333333333333" height="82" rx="8" fill="#F3E4CD" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="1075.5" y="472.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#785021">8</text>
+<rect x="1230.6666666666665" y="420" width="300.3333333333333" height="82" rx="8" fill="#F3E4CD" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="1380.8333333333333" y="472.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#785021">1</text>
+<text xml:space="preserve" x="64" y="610" font-family="DejaVu Sans Condensed" font-size="31" font-weight="700" font-style="normal" text-anchor="start" fill="#242B2A">После запроса 3: capacity</text>
+<rect x="620.0" y="580" width="300.3333333333333" height="82" rx="8" fill="#F3E4CD" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="770.1666666666666" y="632.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#785021">8</text>
+<rect x="925.3333333333333" y="580" width="300.3333333333333" height="82" rx="8" fill="#F3E4CD" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="1075.5" y="632.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#785021">8</text>
+<rect x="1230.6666666666665" y="580" width="300.3333333333333" height="82" rx="8" fill="#F3E4CD" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="1380.8333333333333" y="632.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#785021">8</text>
+<rect x="64" y="795" width="1472" height="65" rx="12" fill="#E0EDF1" stroke="#E0EDF1" stroke-width="2"/>
+<text xml:space="preserve" x="88" y="837" font-family="DejaVu Sans Condensed" font-size="32" font-weight="700" font-style="normal" text-anchor="start" fill="#242B2A">В модели храним 24 места, хотя одновременно нужны только 10.</text>
+<rect x="64" y="879" width="1472" height="83" rx="12" fill="#FFFDFC" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="88" y="929" font-family="DejaVu Sans Condensed" font-size="24" font-weight="700" font-style="normal" text-anchor="start" fill="#235B73">ДАЛЕЕ</text>
+<path d="M211 920 L244 920" fill="none" stroke="#235B73" stroke-width="4" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="270" y="912" font-family="Liberation Sans" font-size="31" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">Сохранённые векторы удерживают максимумы. Можно ли распределять общий запас</text>
+<text xml:space="preserve" x="270" y="948" font-family="Liberation Sans" font-size="31" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">заново?</text>
+</svg>

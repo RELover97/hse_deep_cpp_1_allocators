@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000"><defs><marker id="arr" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" fill="#235B73"/></marker></defs>
+<rect x="0" y="0" width="1600" height="1000" rx="0" fill="#F5F2EC" stroke="#F5F2EC" stroke-width="2"/>
+<rect x="0" y="0" width="1600" height="10" rx="0" fill="#12665C" stroke="#12665C" stroke-width="2"/>
+<text xml:space="preserve" x="64" y="58" font-family="DejaVu Sans Condensed" font-size="24" font-weight="700" font-style="normal" text-anchor="start" fill="#12665C">СВОЙ АЛЛОКАТОР</text>
+<rect x="1047.125" y="28" width="488.875" height="43" rx="10" fill="#D8ECE5" stroke="#D8ECE5" stroke-width="2"/>
+<text xml:space="preserve" x="1065.125" y="57" font-family="DejaVu Sans Condensed" font-size="24" font-weight="700" font-style="normal" text-anchor="start" fill="#12665C">ЗАПУСТИТЬ: ./build/18_shared_arena</text>
+<text xml:space="preserve" x="64" y="120" font-family="DejaVu Sans Condensed" font-size="53" font-weight="700" font-style="normal" text-anchor="start" fill="#242B2A">Два vector — один общий ресурс</text>
+<text xml:space="preserve" x="64" y="174" font-family="Liberation Sans" font-size="31" font-weight="400" font-style="italic" text-anchor="start" fill="#555C59">Каждый получает отдельный блок. Оба вектора существуют одновременно.</text>
+<rect x="64" y="196" width="1472" height="2" rx="0" fill="#D6D1C7" stroke="#D6D1C7" stroke-width="2"/>
+<rect x="64" y="235" width="1472" height="255" rx="18" fill="#242C2B" stroke="#242C2B" stroke-width="2"/>
+<text xml:space="preserve" x="88" y="276" font-family="DejaVu Sans Condensed" font-size="24" font-weight="700" font-style="normal" text-anchor="start" fill="#B7CBCD">C++</text>
+<text xml:space="preserve" x="88" y="321" font-family="Liberation Mono" font-size="31" font-weight="400" font-style="normal" text-anchor="start" fill="#F8F5EC">using List = std::vector&lt;int, LinearAllocator&lt;int&gt;&gt;;</text>
+<text xml:space="preserve" x="88" y="365" font-family="Liberation Mono" font-size="31" font-weight="400" font-style="normal" text-anchor="start" fill="#F8F5EC">List a{LinearAllocator&lt;int&gt;{arena}};</text>
+<text xml:space="preserve" x="88" y="409" font-family="Liberation Mono" font-size="31" font-weight="400" font-style="normal" text-anchor="start" fill="#F8F5EC">List b{LinearAllocator&lt;int&gt;{arena}};</text>
+<text xml:space="preserve" x="88" y="453" font-family="Liberation Mono" font-size="31" font-weight="400" font-style="normal" text-anchor="start" fill="#F8F5EC">a.reserve(3); b.reserve(2);</text>
+<text xml:space="preserve" x="64" y="583" font-family="DejaVu Sans Condensed" font-size="31" font-weight="700" font-style="normal" text-anchor="start" fill="#242B2A">После заполнения (условная ёмкость)</text>
+<rect x="64.0" y="600" width="205.28571428571428" height="90" rx="8" fill="#D8ECE5" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="166.64285714285714" y="656.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#12665C">a: 10</text>
+<rect x="274.2857142857143" y="600" width="205.28571428571428" height="90" rx="8" fill="#D8ECE5" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="376.92857142857144" y="656.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#12665C">a: 20</text>
+<rect x="484.57142857142856" y="600" width="205.28571428571428" height="90" rx="8" fill="#D8ECE5" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="587.2142857142857" y="656.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#12665C">a: 30</text>
+<rect x="694.8571428571429" y="600" width="205.28571428571428" height="90" rx="8" fill="#D8ECE5" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="797.5" y="656.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#12665C">b: 40</text>
+<rect x="905.1428571428571" y="600" width="205.28571428571428" height="90" rx="8" fill="#D8ECE5" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="1007.7857142857142" y="656.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#12665C">b: 50</text>
+<rect x="1115.4285714285713" y="600" width="205.28571428571428" height="90" rx="8" fill="#E6E4DE" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="1218.0714285714284" y="656.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#555C59">—</text>
+<rect x="1325.7142857142858" y="600" width="205.28571428571428" height="90" rx="8" fill="#E6E4DE" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="1428.357142857143" y="656.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#555C59">—</text>
+<rect x="64" y="795" width="1472" height="65" rx="12" fill="#E0EDF1" stroke="#E0EDF1" stroke-width="2"/>
+<text xml:space="preserve" x="88" y="837" font-family="DejaVu Sans Condensed" font-size="32" font-weight="700" font-style="normal" text-anchor="start" fill="#242B2A">Два запроса к arena. Сбрасываем её только после уничтожения обоих vector.</text>
+<rect x="64" y="879" width="1472" height="83" rx="12" fill="#FFFDFC" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="88" y="929" font-family="DejaVu Sans Condensed" font-size="24" font-weight="700" font-style="normal" text-anchor="start" fill="#235B73">ДАЛЕЕ</text>
+<path d="M211 920 L244 920" fill="none" stroke="#235B73" stroke-width="4" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="270" y="912" font-family="Liberation Sans" font-size="31" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">Два контейнера работают одновременно. Проверим отказ, выравнивание и</text>
+<text xml:space="preserve" x="270" y="948" font-family="Liberation Sans" font-size="31" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">совместимость.</text>
+</svg>

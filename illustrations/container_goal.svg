@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000"><defs><marker id="arr" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" fill="#235B73"/></marker></defs>
+<rect x="0" y="0" width="1600" height="1000" rx="0" fill="#F5F2EC" stroke="#F5F2EC" stroke-width="2"/>
+<rect x="0" y="0" width="1600" height="10" rx="0" fill="#235B73" stroke="#235B73" stroke-width="2"/>
+<text xml:space="preserve" x="64" y="58" font-family="DejaVu Sans Condensed" font-size="24" font-weight="700" font-style="normal" text-anchor="start" fill="#235B73">ПАМЯТЬ И ОБЪЕКТЫ</text>
+<text xml:space="preserve" x="64" y="120" font-family="DejaVu Sans Condensed" font-size="53" font-weight="700" font-style="normal" text-anchor="start" fill="#242B2A">Контейнер хранит несколько билетов</text>
+<text xml:space="preserve" x="64" y="174" font-family="Liberation Sans" font-size="31" font-weight="400" font-style="italic" text-anchor="start" fill="#555C59">Вызов emplace_back создаёт новый элемент из аргументов конструктора.</text>
+<rect x="64" y="196" width="1472" height="2" rx="0" fill="#D6D1C7" stroke="#D6D1C7" stroke-width="2"/>
+<rect x="64" y="235" width="1472" height="235" rx="18" fill="#242C2B" stroke="#242C2B" stroke-width="2"/>
+<text xml:space="preserve" x="88" y="276" font-family="DejaVu Sans Condensed" font-size="24" font-weight="700" font-style="normal" text-anchor="start" fill="#B7CBCD">C++</text>
+<text xml:space="preserve" x="88" y="321" font-family="Liberation Mono" font-size="36" font-weight="400" font-style="normal" text-anchor="start" fill="#F8F5EC">std::vector&lt;Ticket&gt; v;</text>
+<text xml:space="preserve" x="88" y="372" font-family="Liberation Mono" font-size="36" font-weight="400" font-style="normal" text-anchor="start" fill="#F8F5EC">v.emplace_back(7);</text>
+<text xml:space="preserve" x="88" y="423" font-family="Liberation Mono" font-size="36" font-weight="400" font-style="normal" text-anchor="start" fill="#F8F5EC">v.emplace_back(9);</text>
+<rect x="64" y="510" width="330" height="170" rx="14" fill="#E0EDF1" stroke="#235B73" stroke-width="2"/>
+<text xml:space="preserve" x="229" y="565" font-family="DejaVu Sans Condensed" font-size="36" font-weight="700" font-style="normal" text-anchor="middle" fill="#235B73">Объект v</text>
+<text xml:space="preserve" x="229" y="622" font-family="Liberation Mono" font-size="32" font-weight="400" font-style="normal" text-anchor="middle" fill="#242B2A">size = 2</text>
+<path d="M405 595 L495 595" fill="none" stroke="#235B73" stroke-width="4" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="510" y="533" font-family="DejaVu Sans Condensed" font-size="31" font-weight="700" font-style="normal" text-anchor="start" fill="#242B2A">Возможное хранилище: capacity = 4</text>
+<rect x="510.0" y="550" width="251.5" height="90" rx="8" fill="#D8ECE5" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="635.75" y="606.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#12665C">7</text>
+<rect x="766.5" y="550" width="251.5" height="90" rx="8" fill="#D8ECE5" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="892.25" y="606.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#12665C">9</text>
+<rect x="1023.0" y="550" width="251.5" height="90" rx="8" fill="#F3E4CD" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="1148.75" y="606.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#785021">—</text>
+<rect x="1279.5" y="550" width="251.5" height="90" rx="8" fill="#F3E4CD" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="1405.25" y="606.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#785021">—</text>
+<rect x="64" y="795" width="1472" height="65" rx="12" fill="#E0EDF1" stroke="#E0EDF1" stroke-width="2"/>
+<text xml:space="preserve" x="88" y="837" font-family="DejaVu Sans Condensed" font-size="32" font-weight="700" font-style="normal" text-anchor="start" fill="#242B2A">size — число элементов, capacity — сколько мест уже выделено.</text>
+<rect x="64" y="879" width="1472" height="83" rx="12" fill="#FFFDFC" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="88" y="929" font-family="DejaVu Sans Condensed" font-size="24" font-weight="700" font-style="normal" text-anchor="start" fill="#235B73">ДАЛЕЕ</text>
+<path d="M211 920 L244 920" fill="none" stroke="#235B73" stroke-width="4" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="270" y="912" font-family="Liberation Sans" font-size="31" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">Вместимость ограничена выделенным блоком. Что произойдёт при заполнении всех</text>
+<text xml:space="preserve" x="270" y="948" font-family="Liberation Sans" font-size="31" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">мест?</text>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000"><defs><marker id="arr" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" fill="#235B73"/></marker></defs>
+<rect x="0" y="0" width="1600" height="1000" rx="0" fill="#F5F2EC" stroke="#F5F2EC" stroke-width="2"/>
+<rect x="0" y="0" width="1600" height="10" rx="0" fill="#235B73" stroke="#235B73" stroke-width="2"/>
+<text xml:space="preserve" x="64" y="58" font-family="DejaVu Sans Condensed" font-size="24" font-weight="700" font-style="normal" text-anchor="start" fill="#235B73">ПАМЯТЬ И ОБЪЕКТЫ</text>
+<text xml:space="preserve" x="64" y="120" font-family="DejaVu Sans Condensed" font-size="53" font-weight="700" font-style="normal" text-anchor="start" fill="#242B2A">Зачем выбирать способ выделения памяти?</text>
+<text xml:space="preserve" x="64" y="174" font-family="Liberation Sans" font-size="31" font-weight="400" font-style="italic" text-anchor="start" fill="#555C59">vector нужен подходящий блок. Способ его получения может различаться.</text>
+<rect x="64" y="196" width="1472" height="2" rx="0" fill="#D6D1C7" stroke="#D6D1C7" stroke-width="2"/>
+<rect x="64" y="245" width="710" height="220" rx="18" fill="#FFFDFC" stroke="#D6D1C7" stroke-width="2"/>
+<rect x="66" y="247" width="706" height="9" rx="4" fill="#235B73" stroke="#235B73" stroke-width="2"/>
+<text xml:space="preserve" x="88" y="308" font-family="DejaVu Sans Condensed" font-size="40" font-weight="700" font-style="normal" text-anchor="start" fill="#235B73">Аллокатор A</text>
+<text xml:space="preserve" x="88" y="374" font-family="Liberation Sans" font-size="35" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">Обычный источник памяти</text>
+<rect x="826" y="245" width="710" height="220" rx="18" fill="#FFFDFC" stroke="#D6D1C7" stroke-width="2"/>
+<rect x="828" y="247" width="706" height="9" rx="4" fill="#785021" stroke="#785021" stroke-width="2"/>
+<text xml:space="preserve" x="850" y="308" font-family="DejaVu Sans Condensed" font-size="40" font-weight="700" font-style="normal" text-anchor="start" fill="#785021">Аллокатор B</text>
+<text xml:space="preserve" x="850" y="374" font-family="Liberation Sans" font-size="35" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">Заранее выделенный буфер</text>
+<path d="M419 475 L419 520" fill="none" stroke="#235B73" stroke-width="4" marker-end="url(#arr)"/>
+<path d="M1181 475 L1181 520" fill="none" stroke="#235B73" stroke-width="4" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="88" y="543" font-family="DejaVu Sans Condensed" font-size="31" font-weight="700" font-style="normal" text-anchor="start" fill="#242B2A">Выданный блок на 8 мест</text>
+<rect x="88.0" y="560" width="77.75" height="82" rx="8" fill="#F3E4CD" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="126.875" y="612.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#785021">—</text>
+<rect x="170.75" y="560" width="77.75" height="82" rx="8" fill="#F3E4CD" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="209.625" y="612.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#785021">—</text>
+<rect x="253.5" y="560" width="77.75" height="82" rx="8" fill="#F3E4CD" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="292.375" y="612.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#785021">—</text>
+<rect x="336.25" y="560" width="77.75" height="82" rx="8" fill="#F3E4CD" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="375.125" y="612.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#785021">—</text>
+<rect x="419.0" y="560" width="77.75" height="82" rx="8" fill="#F3E4CD" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="457.875" y="612.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#785021">—</text>
+<rect x="501.75" y="560" width="77.75" height="82" rx="8" fill="#F3E4CD" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="540.625" y="612.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#785021">—</text>
+<rect x="584.5" y="560" width="77.75" height="82" rx="8" fill="#F3E4CD" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="623.375" y="612.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#785021">—</text>
+<rect x="667.25" y="560" width="77.75" height="82" rx="8" fill="#F3E4CD" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="706.125" y="612.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#785021">—</text>
+<text xml:space="preserve" x="850" y="543" font-family="DejaVu Sans Condensed" font-size="31" font-weight="700" font-style="normal" text-anchor="start" fill="#242B2A">8 мест внутри общего буфера</text>
+<rect x="850.0" y="560" width="61.2" height="82" rx="8" fill="#E6E4DE" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="880.6" y="612.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#555C59">—</text>
+<rect x="916.2" y="560" width="61.2" height="82" rx="8" fill="#F3E4CD" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="946.8000000000001" y="612.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#785021">—</text>
+<rect x="982.4" y="560" width="61.2" height="82" rx="8" fill="#F3E4CD" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="1013.0" y="612.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#785021">—</text>
+<rect x="1048.6" y="560" width="61.2" height="82" rx="8" fill="#F3E4CD" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="1079.1999999999998" y="612.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#785021">—</text>
+<rect x="1114.8" y="560" width="61.2" height="82" rx="8" fill="#F3E4CD" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="1145.3999999999999" y="612.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#785021">—</text>
+<rect x="1181.0" y="560" width="61.2" height="82" rx="8" fill="#F3E4CD" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="1211.6" y="612.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#785021">—</text>
+<rect x="1247.2" y="560" width="61.2" height="82" rx="8" fill="#F3E4CD" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="1277.8" y="612.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#785021">—</text>
+<rect x="1313.4" y="560" width="61.2" height="82" rx="8" fill="#F3E4CD" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="1344.0" y="612.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#785021">—</text>
+<rect x="1379.6" y="560" width="61.2" height="82" rx="8" fill="#F3E4CD" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="1410.1999999999998" y="612.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#785021">—</text>
+<rect x="1445.8000000000002" y="560" width="61.2" height="82" rx="8" fill="#E6E4DE" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="1476.4" y="612.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#555C59">—</text>
+<rect x="64" y="795" width="1472" height="65" rx="12" fill="#E0EDF1" stroke="#E0EDF1" stroke-width="2"/>
+<text xml:space="preserve" x="88" y="837" font-family="DejaVu Sans Condensed" font-size="32" font-weight="700" font-style="normal" text-anchor="start" fill="#242B2A">Не переписываем push_back и reserve. Меняем источник памяти.</text>
+<rect x="64" y="879" width="1472" height="83" rx="12" fill="#FFFDFC" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="88" y="929" font-family="DejaVu Sans Condensed" font-size="24" font-weight="700" font-style="normal" text-anchor="start" fill="#235B73">ДАЛЕЕ</text>
+<path d="M211 920 L244 920" fill="none" stroke="#235B73" stroke-width="4" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="270" y="912" font-family="Liberation Sans" font-size="31" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">Нужны разные стратегии при том же контейнере. Как задать выбранную реализацию</text>
+<text xml:space="preserve" x="270" y="948" font-family="Liberation Sans" font-size="31" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">в типе vector?</text>
+</svg>

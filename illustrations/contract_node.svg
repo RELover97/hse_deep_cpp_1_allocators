@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000"><defs><marker id="arr" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" fill="#235B73"/></marker></defs>
+<rect x="0" y="0" width="1600" height="1000" rx="0" fill="#F5F2EC" stroke="#F5F2EC" stroke-width="2"/>
+<rect x="0" y="0" width="1600" height="10" rx="0" fill="#235B73" stroke="#235B73" stroke-width="2"/>
+<text xml:space="preserve" x="64" y="58" font-family="DejaVu Sans Condensed" font-size="24" font-weight="700" font-style="normal" text-anchor="start" fill="#235B73">ПАМЯТЬ И ОБЪЕКТЫ</text>
+<rect x="1074.40625" y="28" width="461.59375" height="43" rx="10" fill="#E0EDF1" stroke="#E0EDF1" stroke-width="2"/>
+<text xml:space="preserve" x="1092.40625" y="57" font-family="DejaVu Sans Condensed" font-size="24" font-weight="700" font-style="normal" text-anchor="start" fill="#235B73">ПРИМЕР: 11d_allocator_rebind.cpp</text>
+<text xml:space="preserve" x="64" y="120" font-family="DejaVu Sans Condensed" font-size="53" font-weight="700" font-style="normal" text-anchor="start" fill="#242B2A">Почему list&lt;int&gt; нужен аллокатор узлов?</text>
+<text xml:space="preserve" x="64" y="174" font-family="Liberation Sans" font-size="31" font-weight="400" font-style="italic" text-anchor="start" fill="#555C59">Контейнеры хранят элементы по-разному. Сравним типичное устройство vector и list.</text>
+<rect x="64" y="196" width="1472" height="2" rx="0" fill="#D6D1C7" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="64" y="266" font-family="Liberation Mono" font-size="39" font-weight="400" font-style="normal" text-anchor="start" fill="#235B73">std::vector&lt;int&gt;</text>
+<text xml:space="preserve" x="826" y="266" font-family="Liberation Mono" font-size="39" font-weight="400" font-style="normal" text-anchor="start" fill="#235B73">std::list&lt;int&gt;</text>
+<text xml:space="preserve" x="64" y="305" font-family="DejaVu Sans Condensed" font-size="31" font-weight="700" font-style="normal" text-anchor="start" fill="#242B2A">Три int подряд</text>
+<rect x="64.0" y="322" width="231.66666666666666" height="100" rx="8" fill="#D8ECE5" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="179.83333333333331" y="383.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#12665C">10</text>
+<rect x="300.66666666666663" y="322" width="231.66666666666666" height="100" rx="8" fill="#D8ECE5" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="416.49999999999994" y="383.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#12665C">20</text>
+<rect x="537.3333333333333" y="322" width="231.66666666666666" height="100" rx="8" fill="#D8ECE5" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="653.1666666666666" y="383.0" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#12665C">30</text>
+<text xml:space="preserve" x="826" y="305" font-family="DejaVu Sans Condensed" font-size="31" font-weight="700" font-style="normal" text-anchor="start" fill="#242B2A">Узел: int и указатели на соседей</text>
+<rect x="826" y="322" width="710" height="100" rx="10" fill="#FFFDFC" stroke="#235B73" stroke-width="2"/>
+<rect x="838" y="334" width="220" height="76" rx="6" fill="#E0EDF1" stroke="#235B73" stroke-width="2"/>
+<rect x="1066" y="334" width="230" height="76" rx="6" fill="#D8ECE5" stroke="#12665C" stroke-width="2"/>
+<rect x="1304" y="334" width="220" height="76" rx="6" fill="#E0EDF1" stroke="#235B73" stroke-width="2"/>
+<text xml:space="preserve" x="948" y="383" font-family="Liberation Mono" font-size="35" font-weight="400" font-style="normal" text-anchor="middle" fill="#235B73">prev</text>
+<text xml:space="preserve" x="1181" y="383" font-family="Liberation Mono" font-size="35" font-weight="400" font-style="normal" text-anchor="middle" fill="#12665C">int = 10</text>
+<text xml:space="preserve" x="1414" y="383" font-family="Liberation Mono" font-size="35" font-weight="400" font-style="normal" text-anchor="middle" fill="#235B73">next</text>
+<text xml:space="preserve" x="64" y="481" font-family="DejaVu Sans Condensed" font-size="35" font-weight="700" font-style="normal" text-anchor="start" fill="#12665C">Вектору нужна память для int.</text>
+<text xml:space="preserve" x="826" y="481" font-family="DejaVu Sans Condensed" font-size="33" font-weight="700" font-style="normal" text-anchor="start" fill="#12665C">prev — предыдущий, next — следующий</text>
+<rect x="64" y="510" width="710" height="252" rx="18" fill="#242C2B" stroke="#242C2B" stroke-width="2"/>
+<text xml:space="preserve" x="88" y="551" font-family="DejaVu Sans Condensed" font-size="24" font-weight="700" font-style="normal" text-anchor="start" fill="#B7CBCD">A&lt;T&gt; — условное имя аллокатора</text>
+<text xml:space="preserve" x="88" y="596" font-family="Liberation Mono" font-size="32" font-weight="400" font-style="normal" text-anchor="start" fill="#F8F5EC">A&lt;int&gt; alloc;</text>
+<text xml:space="preserve" x="88" y="641" font-family="Liberation Mono" font-size="32" font-weight="400" font-style="normal" text-anchor="start" fill="#F8F5EC">int* p = alloc.allocate(3);</text>
+<rect x="826" y="510" width="710" height="252" rx="18" fill="#242C2B" stroke="#242C2B" stroke-width="2"/>
+<text xml:space="preserve" x="850" y="551" font-family="DejaVu Sans Condensed" font-size="24" font-weight="700" font-style="normal" text-anchor="start" fill="#B7CBCD">Упрощённая модель узла, не тип STL</text>
+<text xml:space="preserve" x="850" y="596" font-family="Liberation Mono" font-size="28" font-weight="400" font-style="normal" text-anchor="start" fill="#F8F5EC">struct Node {</text>
+<text xml:space="preserve" x="850" y="636" font-family="Liberation Mono" font-size="28" font-weight="400" font-style="normal" text-anchor="start" fill="#F8F5EC">    Node* prev; int value;</text>
+<text xml:space="preserve" x="850" y="676" font-family="Liberation Mono" font-size="28" font-weight="400" font-style="normal" text-anchor="start" fill="#F8F5EC">    Node* next;</text>
+<text xml:space="preserve" x="850" y="716" font-family="Liberation Mono" font-size="28" font-weight="400" font-style="normal" text-anchor="start" fill="#F8F5EC">};</text>
+<rect x="64" y="795" width="1472" height="65" rx="12" fill="#E0EDF1" stroke="#E0EDF1" stroke-width="2"/>
+<text xml:space="preserve" x="88" y="837" font-family="DejaVu Sans Condensed" font-size="32" font-weight="700" font-style="normal" text-anchor="start" fill="#242B2A">allocate(1) у A&lt;int&gt; даёт место для int. Его недостаточно для целого Node.</text>
+<rect x="64" y="879" width="1472" height="83" rx="12" fill="#FFFDFC" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="88" y="929" font-family="DejaVu Sans Condensed" font-size="24" font-weight="700" font-style="normal" text-anchor="start" fill="#235B73">ДАЛЕЕ</text>
+<path d="M211 920 L244 920" fill="none" stroke="#235B73" stroke-width="4" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="270" y="912" font-family="Liberation Sans" font-size="31" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">Для целого узла нужен другой тип аллокатора. Как получить его из аллокатора для</text>
+<text xml:space="preserve" x="270" y="948" font-family="Liberation Sans" font-size="31" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">int?</text>
+</svg>

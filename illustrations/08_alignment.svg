@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000"><defs><marker id="arr" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" fill="#235B73"/></marker></defs>
+<rect x="0" y="0" width="1600" height="1000" rx="0" fill="#F5F2EC" stroke="#F5F2EC" stroke-width="2"/>
+<rect x="0" y="0" width="1600" height="10" rx="0" fill="#235B73" stroke="#235B73" stroke-width="2"/>
+<text xml:space="preserve" x="64" y="58" font-family="DejaVu Sans Condensed" font-size="24" font-weight="700" font-style="normal" text-anchor="start" fill="#235B73">ПАМЯТЬ И ОБЪЕКТЫ</text>
+<rect x="1077.125" y="28" width="458.875" height="43" rx="10" fill="#E0EDF1" stroke="#E0EDF1" stroke-width="2"/>
+<text xml:space="preserve" x="1095.125" y="57" font-family="DejaVu Sans Condensed" font-size="24" font-weight="700" font-style="normal" text-anchor="start" fill="#235B73">ПРИМЕР: 04b_aligned_storage.cpp</text>
+<text xml:space="preserve" x="64" y="120" font-family="DejaVu Sans Condensed" font-size="53" font-weight="700" font-style="normal" text-anchor="start" fill="#242B2A">Каким должен быть адрес объекта?</text>
+<text xml:space="preserve" x="64" y="174" font-family="Liberation Sans" font-size="31" font-weight="400" font-style="italic" text-anchor="start" fill="#555C59">Свой буфер: нужно не меньше sizeof(Ticket) байтов подряд. Условно sizeof = 4, alignof = 4.</text>
+<rect x="64" y="196" width="1472" height="2" rx="0" fill="#D6D1C7" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="64" y="277" font-family="DejaVu Sans Condensed" font-size="35" font-weight="700" font-style="normal" text-anchor="start" fill="#A23F32">1001: 4 байта есть, но начало не кратно 4</text>
+<rect x="64.0" y="300" width="117.66666666666667" height="95" rx="8" fill="#E6E4DE" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="122.83333333333334" y="358.5" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#555C59">1000</text>
+<rect x="186.66666666666669" y="300" width="117.66666666666667" height="95" rx="8" fill="#F7E0D9" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="245.50000000000003" y="358.5" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#A23F32">1001</text>
+<rect x="309.33333333333337" y="300" width="117.66666666666667" height="95" rx="8" fill="#F7E0D9" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="368.1666666666667" y="358.5" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#A23F32">1002</text>
+<rect x="432.0" y="300" width="117.66666666666667" height="95" rx="8" fill="#F7E0D9" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="490.8333333333333" y="358.5" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#A23F32">1003</text>
+<rect x="554.6666666666667" y="300" width="117.66666666666667" height="95" rx="8" fill="#F7E0D9" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="613.5000000000001" y="358.5" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#A23F32">1004</text>
+<rect x="677.3333333333334" y="300" width="117.66666666666667" height="95" rx="8" fill="#E6E4DE" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="736.1666666666667" y="358.5" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#555C59">1005</text>
+<rect x="800.0" y="300" width="117.66666666666667" height="95" rx="8" fill="#E6E4DE" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="858.8333333333334" y="358.5" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#555C59">1006</text>
+<rect x="922.6666666666667" y="300" width="117.66666666666667" height="95" rx="8" fill="#E6E4DE" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="981.5000000000001" y="358.5" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#555C59">1007</text>
+<rect x="1045.3333333333335" y="300" width="117.66666666666667" height="95" rx="8" fill="#E6E4DE" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="1104.1666666666667" y="358.5" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#555C59">1008</text>
+<rect x="1168.0" y="300" width="117.66666666666667" height="95" rx="8" fill="#E6E4DE" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="1226.8333333333333" y="358.5" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#555C59">1009</text>
+<rect x="1290.6666666666667" y="300" width="117.66666666666667" height="95" rx="8" fill="#E6E4DE" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="1349.5" y="358.5" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#555C59">1010</text>
+<rect x="1413.3333333333335" y="300" width="117.66666666666667" height="95" rx="8" fill="#E6E4DE" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="1472.1666666666667" y="358.5" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#555C59">1011</text>
+<text xml:space="preserve" x="64" y="451" font-family="Liberation Sans" font-size="34" font-weight="400" font-style="normal" text-anchor="start" fill="#A23F32">1001 % 4 = 1 → нарушение требования типа</text>
+<text xml:space="preserve" x="64" y="512" font-family="DejaVu Sans Condensed" font-size="35" font-weight="700" font-style="normal" text-anchor="start" fill="#12665C">1004: 4 байта есть и начало кратно 4</text>
+<rect x="64.0" y="535" width="117.66666666666667" height="95" rx="8" fill="#E6E4DE" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="122.83333333333334" y="593.5" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#555C59">1000</text>
+<rect x="186.66666666666669" y="535" width="117.66666666666667" height="95" rx="8" fill="#E6E4DE" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="245.50000000000003" y="593.5" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#555C59">1001</text>
+<rect x="309.33333333333337" y="535" width="117.66666666666667" height="95" rx="8" fill="#E6E4DE" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="368.1666666666667" y="593.5" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#555C59">1002</text>
+<rect x="432.0" y="535" width="117.66666666666667" height="95" rx="8" fill="#E6E4DE" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="490.8333333333333" y="593.5" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#555C59">1003</text>
+<rect x="554.6666666666667" y="535" width="117.66666666666667" height="95" rx="8" fill="#F3E4CD" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="613.5000000000001" y="593.5" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#785021">1004</text>
+<rect x="677.3333333333334" y="535" width="117.66666666666667" height="95" rx="8" fill="#F3E4CD" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="736.1666666666667" y="593.5" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#785021">1005</text>
+<rect x="800.0" y="535" width="117.66666666666667" height="95" rx="8" fill="#F3E4CD" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="858.8333333333334" y="593.5" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#785021">1006</text>
+<rect x="922.6666666666667" y="535" width="117.66666666666667" height="95" rx="8" fill="#F3E4CD" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="981.5000000000001" y="593.5" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#785021">1007</text>
+<rect x="1045.3333333333335" y="535" width="117.66666666666667" height="95" rx="8" fill="#E6E4DE" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="1104.1666666666667" y="593.5" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#555C59">1008</text>
+<rect x="1168.0" y="535" width="117.66666666666667" height="95" rx="8" fill="#E6E4DE" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="1226.8333333333333" y="593.5" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#555C59">1009</text>
+<rect x="1290.6666666666667" y="535" width="117.66666666666667" height="95" rx="8" fill="#E6E4DE" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="1349.5" y="593.5" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#555C59">1010</text>
+<rect x="1413.3333333333335" y="535" width="117.66666666666667" height="95" rx="8" fill="#E6E4DE" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="1472.1666666666667" y="593.5" font-family="DejaVu Sans Condensed" font-size="34" font-weight="700" font-style="normal" text-anchor="middle" fill="#555C59">1011</text>
+<text xml:space="preserve" x="64" y="686" font-family="Liberation Sans" font-size="34" font-weight="400" font-style="normal" text-anchor="start" fill="#12665C">1004 % 4 = 0 → адрес подходит</text>
+<rect x="64" y="795" width="1472" height="65" rx="12" fill="#E0EDF1" stroke="#E0EDF1" stroke-width="2"/>
+<text xml:space="preserve" x="88" y="837" font-family="DejaVu Sans Condensed" font-size="29" font-weight="700" font-style="normal" text-anchor="start" fill="#242B2A">Компилятор вправе рассчитывать на выравнивание, заданное типом. Нарушать его нельзя.</text>
+<rect x="64" y="879" width="1472" height="83" rx="12" fill="#FFFDFC" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="88" y="929" font-family="DejaVu Sans Condensed" font-size="24" font-weight="700" font-style="normal" text-anchor="start" fill="#235B73">ДАЛЕЕ</text>
+<path d="M211 920 L244 920" fill="none" stroke="#235B73" stroke-width="4" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="270" y="912" font-family="Liberation Sans" font-size="31" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">Размер и адрес — два разных требования. Как создать массив именно для хранения</text>
+<text xml:space="preserve" x="270" y="948" font-family="Liberation Sans" font-size="31" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">байтов?</text>
+</svg>

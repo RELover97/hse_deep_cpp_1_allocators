@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000"><defs><marker id="arr" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" fill="#235B73"/></marker></defs>
+<rect x="0" y="0" width="1600" height="1000" rx="0" fill="#F5F2EC" stroke="#F5F2EC" stroke-width="2"/>
+<rect x="0" y="0" width="1600" height="10" rx="0" fill="#235B73" stroke="#235B73" stroke-width="2"/>
+<text xml:space="preserve" x="64" y="58" font-family="DejaVu Sans Condensed" font-size="24" font-weight="700" font-style="normal" text-anchor="start" fill="#235B73">ПАМЯТЬ И ОБЪЕКТЫ</text>
+<rect x="1102.71875" y="28" width="433.28125" height="43" rx="10" fill="#E0EDF1" stroke="#E0EDF1" stroke-width="2"/>
+<text xml:space="preserve" x="1120.71875" y="57" font-family="DejaVu Sans Condensed" font-size="24" font-weight="700" font-style="normal" text-anchor="start" fill="#235B73">ПРИМЕР: 12_allocator_traits.cpp</text>
+<text xml:space="preserve" x="64" y="120" font-family="DejaVu Sans Condensed" font-size="53" font-weight="700" font-style="normal" text-anchor="start" fill="#242B2A">Учебный тип Item</text>
+<text xml:space="preserve" x="64" y="174" font-family="Liberation Sans" font-size="31" font-weight="400" font-style="italic" text-anchor="start" fill="#555C59">Конструктор и деструктор печатают значение; сравним два аллокатора.</text>
+<rect x="64" y="196" width="1472" height="2" rx="0" fill="#D6D1C7" stroke="#D6D1C7" stroke-width="2"/>
+<rect x="64" y="230" width="1472" height="530" rx="18" fill="#242C2B" stroke="#242C2B" stroke-width="2"/>
+<text xml:space="preserve" x="88" y="271" font-family="DejaVu Sans Condensed" font-size="24" font-weight="700" font-style="normal" text-anchor="start" fill="#B7CBCD">C++</text>
+<text xml:space="preserve" x="88" y="316" font-family="Liberation Mono" font-size="32" font-weight="400" font-style="normal" text-anchor="start" fill="#F8F5EC">struct Item {</text>
+<text xml:space="preserve" x="88" y="361" font-family="Liberation Mono" font-size="32" font-weight="400" font-style="normal" text-anchor="start" fill="#F8F5EC">    int value;</text>
+<text xml:space="preserve" x="88" y="406" font-family="Liberation Mono" font-size="32" font-weight="400" font-style="normal" text-anchor="start" fill="#F8F5EC">    explicit Item(int v) : value(v) {</text>
+<text xml:space="preserve" x="88" y="451" font-family="Liberation Mono" font-size="32" font-weight="400" font-style="normal" text-anchor="start" fill="#F8F5EC">        std::printf(&quot;construct %d\n&quot;, value);</text>
+<text xml:space="preserve" x="88" y="496" font-family="Liberation Mono" font-size="32" font-weight="400" font-style="normal" text-anchor="start" fill="#F8F5EC">    }</text>
+<text xml:space="preserve" x="88" y="541" font-family="Liberation Mono" font-size="32" font-weight="400" font-style="normal" text-anchor="start" fill="#F8F5EC">    ~Item() {</text>
+<text xml:space="preserve" x="88" y="586" font-family="Liberation Mono" font-size="32" font-weight="400" font-style="normal" text-anchor="start" fill="#F8F5EC">        std::printf(&quot;destroy %d\n&quot;, value);</text>
+<text xml:space="preserve" x="88" y="631" font-family="Liberation Mono" font-size="32" font-weight="400" font-style="normal" text-anchor="start" fill="#F8F5EC">    }</text>
+<text xml:space="preserve" x="88" y="676" font-family="Liberation Mono" font-size="32" font-weight="400" font-style="normal" text-anchor="start" fill="#F8F5EC">};</text>
+<rect x="64" y="795" width="1472" height="65" rx="12" fill="#E0EDF1" stroke="#E0EDF1" stroke-width="2"/>
+<text xml:space="preserve" x="88" y="837" font-family="DejaVu Sans Condensed" font-size="32" font-weight="700" font-style="normal" text-anchor="start" fill="#242B2A">Item позволяет увидеть, когда объект создан и когда уничтожен.</text>
+<rect x="64" y="879" width="1472" height="83" rx="12" fill="#FFFDFC" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="88" y="929" font-family="DejaVu Sans Condensed" font-size="24" font-weight="700" font-style="normal" text-anchor="start" fill="#235B73">ДАЛЕЕ</text>
+<path d="M211 920 L244 920" fill="none" stroke="#235B73" stroke-width="4" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="270" y="912" font-family="Liberation Sans" font-size="31" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">Один Item можно создать через construct или placement new. Обязан ли каждый</text>
+<text xml:space="preserve" x="270" y="948" font-family="Liberation Sans" font-size="31" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">аллокатор иметь construct?</text>
+</svg>

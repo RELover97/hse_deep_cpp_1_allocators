@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000"><defs><marker id="arr" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" fill="#235B73"/></marker></defs>
+<rect x="0" y="0" width="1600" height="1000" rx="0" fill="#F5F2EC" stroke="#F5F2EC" stroke-width="2"/>
+<rect x="0" y="0" width="1600" height="10" rx="0" fill="#235B73" stroke="#235B73" stroke-width="2"/>
+<text xml:space="preserve" x="64" y="58" font-family="DejaVu Sans Condensed" font-size="24" font-weight="700" font-style="normal" text-anchor="start" fill="#235B73">ПАМЯТЬ И ОБЪЕКТЫ</text>
+<text xml:space="preserve" x="64" y="120" font-family="DejaVu Sans Condensed" font-size="53" font-weight="700" font-style="normal" text-anchor="start" fill="#242B2A">Готовая память: кто освобождает место?</text>
+<text xml:space="preserve" x="64" y="174" font-family="Liberation Sans" font-size="31" font-weight="400" font-style="italic" text-anchor="start" fill="#555C59">Сопоставим обычную placement new с вариантом new (slot), который ведёт учёт занятости.</text>
+<rect x="64" y="196" width="1472" height="2" rx="0" fill="#D6D1C7" stroke="#D6D1C7" stroke-width="2"/>
+<rect x="64" y="222" width="710" height="126" rx="18" fill="#242C2B" stroke="#242C2B" stroke-width="2"/>
+<text xml:space="preserve" x="88" y="263" font-family="DejaVu Sans Condensed" font-size="24" font-weight="700" font-style="normal" text-anchor="start" fill="#B7CBCD">Стандартная форма: адрес уже есть</text>
+<text xml:space="preserve" x="88" y="308" font-family="Liberation Mono" font-size="36" font-weight="400" font-style="normal" text-anchor="start" fill="#F8F5EC">::new (raw) Ticket(7);</text>
+<rect x="826" y="222" width="710" height="126" rx="18" fill="#242C2B" stroke="#242C2B" stroke-width="2"/>
+<text xml:space="preserve" x="850" y="263" font-family="DejaVu Sans Condensed" font-size="24" font-weight="700" font-style="normal" text-anchor="start" fill="#B7CBCD">Наша форма: аргумент Slot&amp;</text>
+<text xml:space="preserve" x="850" y="308" font-family="Liberation Mono" font-size="36" font-weight="400" font-style="normal" text-anchor="start" fill="#F8F5EC">new (slot) Ticket(7);</text>
+<rect x="64" y="375" width="710" height="368" rx="18" fill="#FFFDFC" stroke="#D6D1C7" stroke-width="2"/>
+<rect x="66" y="377" width="706" height="9" rx="4" fill="#785021" stroke="#785021" stroke-width="2"/>
+<text xml:space="preserve" x="88" y="438" font-family="DejaVu Sans Condensed" font-size="40" font-weight="700" font-style="normal" text-anchor="start" fill="#785021">Стандартная пара</text>
+<text xml:space="preserve" x="88" y="504" font-family="Liberation Sans" font-size="35" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">operator new(n, raw) возвращает raw</text>
+<text xml:space="preserve" x="88" y="561" font-family="Liberation Sans" font-size="32" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">При исключении placement delete — пустая</text>
+<text xml:space="preserve" x="88" y="618" font-family="Liberation Sans" font-size="35" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">При успехе сами вызываем деструктор</text>
+<text xml:space="preserve" x="88" y="675" font-family="Liberation Sans" font-size="35" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">Память возвращает её владелец</text>
+<rect x="826" y="375" width="710" height="388" rx="18" fill="#FFFDFC" stroke="#D6D1C7" stroke-width="2"/>
+<rect x="828" y="377" width="706" height="9" rx="4" fill="#12665C" stroke="#12665C" stroke-width="2"/>
+<text xml:space="preserve" x="850" y="438" font-family="DejaVu Sans Condensed" font-size="40" font-weight="700" font-style="normal" text-anchor="start" fill="#12665C">Пользовательская пара</text>
+<text xml:space="preserve" x="850" y="504" font-family="Liberation Sans" font-size="35" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">operator new(n, slot): occupied = true</text>
+<text xml:space="preserve" x="850" y="561" font-family="Liberation Sans" font-size="35" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">При исключении: operator delete(p, slot)</text>
+<text xml:space="preserve" x="850" y="618" font-family="Liberation Sans" font-size="35" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">Она устанавливает occupied = false</text>
+<text xml:space="preserve" x="850" y="675" font-family="Liberation Sans" font-size="35" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">При успехе: сами вызываем деструктор</text>
+<text xml:space="preserve" x="850" y="732" font-family="Liberation Sans" font-size="35" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">и устанавливаем occupied = false</text>
+<rect x="64" y="795" width="1472" height="65" rx="12" fill="#E0EDF1" stroke="#E0EDF1" stroke-width="2"/>
+<text xml:space="preserve" x="88" y="837" font-family="DejaVu Sans Condensed" font-size="29" font-weight="700" font-style="normal" text-anchor="start" fill="#242B2A">Для Ticket внутри Slot обычный delete недопустим. При ошибке работает парная функция.</text>
+<rect x="64" y="879" width="1472" height="83" rx="12" fill="#FFFDFC" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="88" y="929" font-family="DejaVu Sans Condensed" font-size="24" font-weight="700" font-style="normal" text-anchor="start" fill="#235B73">ДАЛЕЕ</text>
+<path d="M211 920 L244 920" fill="none" stroke="#235B73" stroke-width="4" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="270" y="912" font-family="Liberation Sans" font-size="31" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">Теперь понятно, кто получает и возвращает блок. Но откуда глобальный operator new</text>
+<text xml:space="preserve" x="270" y="948" font-family="Liberation Sans" font-size="31" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">получает саму память?</text>
+</svg>

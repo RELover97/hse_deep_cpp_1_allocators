@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000"><defs><marker id="arr" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0 L9 4 L0 8 Z" fill="#235B73"/></marker></defs>
+<rect x="0" y="0" width="1600" height="1000" rx="0" fill="#F5F2EC" stroke="#F5F2EC" stroke-width="2"/>
+<rect x="0" y="0" width="1600" height="10" rx="0" fill="#235B73" stroke="#235B73" stroke-width="2"/>
+<text xml:space="preserve" x="64" y="58" font-family="DejaVu Sans Condensed" font-size="24" font-weight="700" font-style="normal" text-anchor="start" fill="#235B73">ПАМЯТЬ И ОБЪЕКТЫ</text>
+<text xml:space="preserve" x="64" y="120" font-family="DejaVu Sans Condensed" font-size="53" font-weight="700" font-style="normal" text-anchor="start" fill="#242B2A">Кто предоставляет память для new?</text>
+<text xml:space="preserve" x="64" y="174" font-family="Liberation Sans" font-size="31" font-weight="400" font-style="italic" text-anchor="start" fill="#555C59">Типичный путь: функция C++ обращается к менеджеру памяти библиотеки.</text>
+<rect x="64" y="196" width="1472" height="2" rx="0" fill="#D6D1C7" stroke="#D6D1C7" stroke-width="2"/>
+<rect x="64" y="250" width="470" height="330" rx="18" fill="#FFFDFC" stroke="#D6D1C7" stroke-width="2"/>
+<rect x="66" y="252" width="466" height="9" rx="4" fill="#235B73" stroke="#235B73" stroke-width="2"/>
+<text xml:space="preserve" x="88" y="313" font-family="DejaVu Sans Condensed" font-size="40" font-weight="700" font-style="normal" text-anchor="start" fill="#235B73">Программа</text>
+<text xml:space="preserve" x="88" y="379" font-family="Liberation Sans" font-size="35" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">new Ticket(7)</text>
+<text xml:space="preserve" x="88" y="436" font-family="Liberation Sans" font-size="35" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">operator new(размер)</text>
+<path d="M542 415 L584 415" fill="none" stroke="#235B73" stroke-width="4" marker-end="url(#arr)"/>
+<rect x="594" y="250" width="470" height="330" rx="18" fill="#FFFDFC" stroke="#D6D1C7" stroke-width="2"/>
+<rect x="596" y="252" width="466" height="9" rx="4" fill="#785021" stroke="#785021" stroke-width="2"/>
+<text xml:space="preserve" x="618" y="313" font-family="DejaVu Sans Condensed" font-size="40" font-weight="700" font-style="normal" text-anchor="start" fill="#785021">Менеджер памяти</text>
+<text xml:space="preserve" x="618" y="379" font-family="Liberation Sans" font-size="35" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">Например, malloc</text>
+<text xml:space="preserve" x="618" y="436" font-family="Liberation Sans" font-size="35" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">Учёт блоков</text>
+<text xml:space="preserve" x="618" y="493" font-family="Liberation Sans" font-size="35" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">Выдача адреса</text>
+<path d="M1072 415 L1114 415" fill="none" stroke="#235B73" stroke-width="4" marker-end="url(#arr)"/>
+<rect x="1124" y="250" width="412" height="330" rx="18" fill="#FFFDFC" stroke="#D6D1C7" stroke-width="2"/>
+<rect x="1126" y="252" width="408" height="9" rx="4" fill="#555C59" stroke="#555C59" stroke-width="2"/>
+<text xml:space="preserve" x="1148" y="313" font-family="DejaVu Sans Condensed" font-size="40" font-weight="700" font-style="normal" text-anchor="start" fill="#555C59">ОС</text>
+<text xml:space="preserve" x="1148" y="379" font-family="Liberation Sans" font-size="35" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">Выдаёт области</text>
+<text xml:space="preserve" x="1148" y="436" font-family="Liberation Sans" font-size="35" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">по запросу</text>
+<text xml:space="preserve" x="64" y="650" font-family="DejaVu Sans Condensed" font-size="35" font-weight="700" font-style="normal" text-anchor="start" fill="#242B2A">Менеджер — часть программы, а не операционной системы.</text>
+<rect x="64" y="795" width="1472" height="65" rx="12" fill="#E0EDF1" stroke="#E0EDF1" stroke-width="2"/>
+<text xml:space="preserve" x="88" y="837" font-family="DejaVu Sans Condensed" font-size="32" font-weight="700" font-style="normal" text-anchor="start" fill="#242B2A">Запрос блока не обязан сопровождаться обращением к ОС.</text>
+<rect x="64" y="879" width="1472" height="83" rx="12" fill="#FFFDFC" stroke="#D6D1C7" stroke-width="2"/>
+<text xml:space="preserve" x="88" y="929" font-family="DejaVu Sans Condensed" font-size="24" font-weight="700" font-style="normal" text-anchor="start" fill="#235B73">ДАЛЕЕ</text>
+<path d="M211 920 L244 920" fill="none" stroke="#235B73" stroke-width="4" marker-end="url(#arr)"/>
+<text xml:space="preserve" x="270" y="929" font-family="Liberation Sans" font-size="31" font-weight="400" font-style="normal" text-anchor="start" fill="#242B2A">Зачем нужен промежуточный менеджер, если память можно запросить у ОС?</text>
+</svg>
